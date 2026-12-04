@@ -1,0 +1,55 @@
+$ python simulations/07_relaxometry/t1_phonon_relaxometry.py --no-show --save-anim
+
+================================================================
+  T1 relaxometry: spin + explicit phonon modes
+================================================================
+  F_s          = 5.0 GHz
+  T            = 100 mK
+  kT_over_h    = 2.0836 GHz
+  phonon_modes = [4.85 5.   5.15] GHz
+  n_th         = [0.1081 0.0998 0.0922]
+  N_fock       = 4
+  hilbert_dim  = 128
+  frame        = rotating (RWA)
+  P_up_thermal = 0.08320
+================================================================
+  RWA validation (N_fock = 3, 0-150 ns): max |P_rwa - P_lab| = 4.53e-05; runtime RWA 0.4 s vs lab frame 12.5 s
+
+================================================================
+  Regime: underdamped
+================================================================
+  g            = [0.03 0.06 0.03] GHz
+  kappa        = [0.008 0.008 0.008] GHz
+  g_over_kappa = 7.50 -> UNDERDAMPED (revivals)
+  runtime      = 6.6 s
+================================================================
+  T1 (golden rule)        =     0.29 ns   [Gamma_down = 3.1107e+00, Gamma_up = 2.8229e-01 1/ns]  <- NOT valid here (g > kappa/2)
+  P_eq (golden rule)      = 0.08320
+  T1 (exponential fit)    =    25.22 ± 1.42 ns
+  P_eq (fit)              = 0.08701
+  P_eq (thermal)          = 0.08320
+  P_up(t_end)             = 0.08321
+  vacuum-Rabi period pi/(g/2) = 16.67 ns
+  envelope decay time     = 31.60 ns (from 12 maxima; resonant mode alone: 2/kappa = 39.79 ns)
+  revival peaks detected  = 8; first at [ 16.5  33.5  50.1  67.1  83.6 100.1] ns
+  mean revival spacing    = 16.74 ns
+[figure] saved figures/t1_phonon_relaxometry/t1_underdamped.png
+
+================================================================
+  Regime: overdamped
+================================================================
+  g            = [0.01 0.02 0.01] GHz
+  kappa        = [0.2 0.2 0.2] GHz
+  g_over_kappa = 0.10 -> OVERDAMPED (exponential)
+  runtime      = 6.4 s
+================================================================
+  T1 (golden rule)        =    57.49 ns   [Gamma_down = 1.5947e-02, Gamma_up = 1.4478e-03 1/ns]
+  P_eq (golden rule)      = 0.08323
+  T1 (exponential fit)    =    57.56 ± 0.02 ns
+  P_eq (fit)              = 0.08288
+  P_eq (thermal)          = 0.08320
+  P_up(t_end)             = 0.08824
+[figure] saved figures/t1_phonon_relaxometry/t1_overdamped.png
+[figure] saved figures/t1_phonon_relaxometry/t1_regime_comparison.png
+
+[exit code 0, 28.4 s]

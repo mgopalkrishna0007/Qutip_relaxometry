@@ -1,0 +1,112 @@
+/* Stylesheet for the HTML/PDF version of the report (tools/build_report.py). */
+
+html { font-size: 10.5pt; }
+body {
+  font-family: "DejaVu Serif", Georgia, "Times New Roman", serif;
+  line-height: 1.45;
+  color: #1d1d1f;
+  max-width: 180mm;
+  margin: 0 auto;
+  padding: 0;
+}
+h1, h2, h3, h4 {
+  font-family: "DejaVu Sans", "Helvetica Neue", Arial, sans-serif;
+  color: #12355b;
+  line-height: 1.25;
+}
+h1 { font-size: 22pt; margin-top: 0; }
+h2 {
+  font-size: 15pt;
+  border-bottom: 1.5px solid #12355b;
+  padding-bottom: 2px;
+  margin-top: 1.6em;
+  break-before: page;
+}
+/* The first h2 (Contents) follows the title directly. */
+h2#contents { break-before: auto; }
+h3 { font-size: 12pt; margin-top: 1.4em; break-after: avoid; }
+
+a { color: #1a5fb4; text-decoration: none; }
+hr { border: none; border-top: 1px solid #ccc; margin: 1.2em 0; }
+
+blockquote {
+  margin: 0.8em 0;
+  padding: 0.4em 0.9em;
+  background: #f3f6fa;
+  border-left: 3px solid #7a9cc6;
+  color: #333;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  margin: 0.8em 0;
+  font-size: 9pt;
+  width: 100%;
+  break-inside: auto;
+}
+th, td { border: 1px solid #c8cfd8; padding: 3px 6px; vertical-align: top; }
+th { background: #e8eef5; text-align: left; }
+tr { break-inside: avoid; }
+td img { max-width: 100%; }
+
+/* Figures */
+img { max-width: 100%; height: auto; }
+p > img:only-child, figure img { display: block; margin: 0.6em auto; max-height: 120mm; }
+figure { margin: 0.8em 0; break-inside: avoid; text-align: center; }
+figcaption { font-size: 9pt; color: #555; }
+p em:only-child { display: block; font-size: 9pt; color: #555; text-align: center; }
+
+/* Code */
+code {
+  font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  font-size: 0.86em;
+  background: #f4f4f4;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+pre {
+  font-size: 7.2pt;
+  line-height: 1.32;
+  background: #f7f7f9;
+  border: 1px solid #e1e1e8;
+  border-radius: 3px;
+  padding: 6px 8px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+pre code { background: none; padding: 0; font-size: inherit; }
+
+/* Console logs */
+pre.text, div.sourceCode pre.text, pre:has(> code.language-text) {
+  background: #10151c;
+  color: #d7e0ea;
+  border-color: #10151c;
+}
+
+details { margin: 0.6em 0; }
+details > summary {
+  font-family: "DejaVu Sans", Arial, sans-serif;
+  font-size: 9.5pt;
+  font-weight: bold;
+  color: #12355b;
+  margin-bottom: 0.3em;
+}
+
+/* Maths */
+math { font-size: 1.05em; }
+math[display="block"] { margin: 0.6em 0; }
+
+@media screen {
+  body { padding: 2em 1em; }
+}
+@page { size: A4; }
+
+/* pandoc's print style gives source lines a 5em hanging indent, which pushes
+   the code to the right; keep the code flush with the box instead. */
+@media print {
+  pre > code.sourceCode > span {
+    text-indent: 0 !important;
+    padding-left: 0 !important;
+  }
+}

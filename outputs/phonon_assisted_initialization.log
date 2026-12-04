@@ -1,0 +1,21 @@
+$ python simulations/04_bloch_redfield/phonon_assisted_initialization.py --no-show --save-anim
+[figure] saved figures/phonon_assisted_initialization/phonon_spectrum.png
+
+================================================================
+  Phonon-assisted exciton initialisation
+================================================================
+  T             = 4.2 K
+  pulse_FWHM    = 17.0 ps
+  detunings_meV = [-0.99  0.    0.99]
+  n_pulse_areas = 80
+  J_peak        = 3.23 rad/ps (≈ 2.13 meV)
+================================================================
+  detuning -0.99 meV: final exciton population at area 13 pi = 0.0194  (max 0.0258)
+  detuning +0.00 meV: final exciton population at area 13 pi = 0.5707  (max 0.9937)
+  detuning +0.99 meV: final exciton population at area 13 pi = 0.9461  (max 0.9461)
+  check: +1 meV: population increases monotonically    True
+  check: +1 meV: inversion > 0.9 at large area         True
+  check: -1 meV: population < 0.1 at large area        True
+[figure] saved figures/phonon_assisted_initialization/exciton_population_vs_pulse_area.png
+
+[exit code 0, 21.2 s]

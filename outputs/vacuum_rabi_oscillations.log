@@ -1,0 +1,19 @@
+$ python simulations/02_lindblad_master_equation/vacuum_rabi_oscillations.py --no-show --save-anim
+
+================================================================
+  Vacuum Rabi oscillations
+================================================================
+  N                  = 15
+  g                  = 0.3142
+  kappa              = 0.005
+  gamma              = 0.05
+  RWA                = True
+  vacuum_Rabi_period = 10.000
+================================================================
+  n_th = 0.0: <n>(t_end) = 0.0000, P_e(t_end) = 0.3330
+  n_th = 2.0: <n>(t_end) = 0.3627, P_e(t_end) = 0.3013
+  check: excitation number non-increasing at T=0 : True
+  check: closed system max |P_e - cos^2(gt)|     : 2.08e-06
+[figure] saved figures/vacuum_rabi_oscillations/vacuum_rabi_T0_vs_thermal.png
+
+[exit code 0, 1.1 s]

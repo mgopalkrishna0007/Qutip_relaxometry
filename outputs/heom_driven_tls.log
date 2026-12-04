@@ -1,0 +1,20 @@
+$ python simulations/06_heom/heom_driven_tls.py --no-show --save-anim
+
+================================================================
+  HEOM: driven qubit in a Drude–Lorentz bath
+================================================================
+  lambda_   = 0.8
+  gamma     = 0.5
+  T         = 0.5
+  Nk        = 2
+  max_depth = 5
+  drive     = A=0.5, omega_d=1.0
+================================================================
+  Tr(rho0) = 1.000
+  Matsubara: P00(t_end) = 0.1768, P11(t_end) = 0.8232, |rho01|(t_end) = 0.0932, trace = 1.000000
+  Padé     : P00(t_end) = 0.1982, P11(t_end) = 0.8018, |rho01|(t_end) = 0.0851, trace = 1.000000
+  max |P00_Matsubara - P00_Pade| = 2.36e-02
+  no bath:   |rho01|(t_end) = 0.4830
+[figure] saved figures/heom_driven_tls/heom_populations_coherence.png
+
+[exit code 0, 1.2 s]

@@ -1,0 +1,10 @@
+# Core dependencies (tested with the versions in brackets)
+qutip>=5.0          # [5.3.1]  quantum toolbox: solvers, Bloch sphere, HEOM
+numpy>=1.22         # [2.5.3]
+scipy>=1.8          # [1.18.1] curve fitting, peak detection
+matplotlib>=3.5     # [3.11.2] all figures and animations
+pillow>=9.0         # [13.0.0] GIF writer for --save-anim
+
+# Optional
+# cython            # lets QuTiP compile string coefficients (faster); the
+#                   # scripts use Python-function coefficients and do not need it

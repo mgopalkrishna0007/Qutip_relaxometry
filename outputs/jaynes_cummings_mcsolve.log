@@ -1,0 +1,29 @@
+$ python simulations/03_monte_carlo/jaynes_cummings_mcsolve.py --no-show --save-anim
+
+================================================================
+  Monte Carlo wave-function method (mcsolve)
+================================================================
+  cavity_N = 10
+  n0       = 8
+  g        = 1.5708
+  kappa    = 0.1
+  ntraj    = 500
+================================================================
+  max |<n>_mc - <n>_me|   = 0.1912
+  max |P_e,mc - P_e,me|   = 0.0440
+[figure] saved figures/jaynes_cummings_mcsolve/mcsolve_vs_mesolve.png
+  trajectory 1: 8 jumps at t = [ 0.3  4.8  5.8  6.1  7.  14.1 30.2 37. ]
+  trajectory 2: 8 jumps at t = [ 1.   5.3  8.  12.5 19.3 23.2 30.  33.1]
+  trajectory 3: 8 jumps at t = [ 0.6  1.7  7.9  8.7 10.  20.7 46.7 77.7]
+[figure] saved figures/jaynes_cummings_mcsolve/single_trajectories.png
+  RMS error of <n> vs ntraj:
+    ntraj =     1:  RMS = 0.4785
+    ntraj =     3:  RMS = 0.3754
+    ntraj =    10:  RMS = 0.1828
+    ntraj =    30:  RMS = 0.1542
+    ntraj =   100:  RMS = 0.0761
+    ntraj =   300:  RMS = 0.0345
+    ntraj =  1000:  RMS = 0.0101
+[figure] saved figures/jaynes_cummings_mcsolve/convergence.png
+
+[exit code 0, 28.7 s]

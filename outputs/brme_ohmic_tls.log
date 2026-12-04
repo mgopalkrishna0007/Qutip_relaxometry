@@ -1,0 +1,27 @@
+$ python simulations/04_bloch_redfield/brme_ohmic_tls.py --no-show --save-anim
+
+================================================================
+  Bloch-Redfield: tilted qubit in an Ohmic bath
+================================================================
+  delta            = 1.2566
+  eps0             = 6.2832
+  gamma1           = 0.5
+  w_q              = 6.4076
+  predicted_Gamma1 = 0.2451
+  predicted_T1     = 4.079
+================================================================
+  Redfield tensor R (Fock basis) =
+[[-0.001+0.j    -0.008+0.628j -0.008-0.628j  0.241+0.j   ]
+ [ 0.016+0.628j -0.163-6.283j -0.002+0.j     0.032-0.628j]
+ [ 0.016-0.628j -0.002+0.j    -0.163+6.283j  0.032+0.628j]
+ [ 0.001+0.j     0.008-0.628j  0.008+0.628j -0.241+0.j   ]]
+  max |mesolve(R) - brmesolve| = 1.15e-13
+  final Bloch vector  = (0.1778, -0.0570, 0.9777)
+  ground-state vector = [0.1961 0.     0.9806]
+  fitted relaxation rate of <n.sigma> = 0.2451 (Fermi golden rule: 0.2451)
+[figure] saved figures/brme_ohmic_tls/ohmic_spectrum.png
+[figure] saved figures/brme_ohmic_tls/expectation_values.png
+[figure] saved figures/brme_ohmic_tls/bloch_trajectory.png
+[anim]   saved figures/brme_ohmic_tls/bloch_animation.gif
+
+[exit code 0, 5.8 s]

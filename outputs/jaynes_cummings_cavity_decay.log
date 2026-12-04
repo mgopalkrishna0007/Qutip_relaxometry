@@ -1,0 +1,16 @@
+$ python simulations/02_lindblad_master_equation/jaynes_cummings_cavity_decay.py --no-show --save-anim
+
+================================================================
+  Jaynes–Cummings with cavity decay
+================================================================
+  n0                       = 5
+  g                        = 1.5708
+  kappa                    = 0.8
+  vacuum_rabi_period       = 0.8944
+  lossless_max_err_vs_sin2 = 1.20e-06
+================================================================
+  lossy:  <n>(t_end) = 0.0208,  P_e(t_end) = 0.0251
+  excitation number N(t) decays from 5.00 to 0.0458
+[figure] saved figures/jaynes_cummings_cavity_decay/jc_cavity_decay.png
+
+[exit code 0, 1.0 s]

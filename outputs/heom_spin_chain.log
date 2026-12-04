@@ -1,0 +1,22 @@
+$ python simulations/06_heom/heom_spin_chain.py --no-show --save-anim
+
+================================================================
+  HEOM spin chain (bath on spin 0)
+================================================================
+  N         = 5
+  J         = 0.6283
+  lambda_   = 0.1
+  gamma     = 0.5
+  T         = 0.5
+  Nk        = 2
+  max_depth = 5
+================================================================
+  max deviation depth 5 vs depth 3: 4.87e-03
+  spin-0 transverse |r_perp|: 1.000 -> 0.0768 (closed chain: 0.7730)
+  <sz0>(t_end): HEOM = 0.7440, closed = 0.4024
+  <sz1>(t_end): HEOM = 0.8361, closed = 0.8679
+  <sz2>(t_end): HEOM = 0.8337, closed = 0.8679
+[figure] saved figures/heom_spin_chain/heom_sz_dynamics.png
+[figure] saved figures/heom_spin_chain/heom_bloch_components.png
+
+[exit code 0, 11.5 s]

@@ -1,0 +1,16 @@
+$ python simulations/02_lindblad_master_equation/lambda_atom_photon_source.py --no-show --save-anim
+
+================================================================
+  Λ-atom single-photon source (vSTIRAP)
+================================================================
+  kappa  = 1.5
+  gamma  = 6.0
+  g      = 5.0
+  Omega0 = 9.0
+================================================================
+  photon emitted through cavity : P = 0.9490
+  final populations: |u,0> = 0.0000, |g,0> = 1.0000, |e,0> = 2.08e-10
+  peak photon flux kappa<n> = 0.2540 at t = -4.58
+[figure] saved figures/lambda_atom_photon_source/vstirap_populations.png
+
+[exit code 0, 1.1 s]

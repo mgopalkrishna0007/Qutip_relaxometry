@@ -1,0 +1,14 @@
+$ python simulations/04_bloch_redfield/brme_time_dependent_coupling.py --no-show --save-anim
+
+================================================================
+  Bloch-Redfield with time-dependent coupling
+================================================================
+  kappa = 0.2
+================================================================
+  A) N=10, n0=9: <n>(t_end) = 7.36864, analytic = 7.36864, max error = 1.64e-08
+     frozen limit n0*exp(-kappa) = 7.36858
+  B) N=2 undriven: max error vs analytic = 7.92e-09
+     N=2 driven:   <n>(t_end) = 0.4531, min/max over run = 0.273/1.000
+[figure] saved figures/brme_time_dependent_coupling/damped_oscillator_vs_analytic.png
+
+[exit code 0, 1.3 s]

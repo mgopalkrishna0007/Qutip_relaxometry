@@ -1,0 +1,18 @@
+$ python simulations/02_lindblad_master_equation/driven_qubit_bloch.py --no-show --save-anim
+
+================================================================
+  Qubit with sigma_x noise
+================================================================
+  delta           = 1.2566
+  eps0            = 6.2832
+  gamma           = 0.05
+  precession_freq = 6.4076 rad/time
+  field_axis      = [0.1961 0.     0.9806]
+================================================================
+  final Bloch vector = (0.0373, 0.1099, 0.3745)
+  final |r| = 0.3921,  final purity Tr(rho^2) = 0.5769
+[figure] saved figures/driven_qubit_bloch/expectation_values.png
+[figure] saved figures/driven_qubit_bloch/bloch_trajectory.png
+[anim]   saved figures/driven_qubit_bloch/bloch_animation.gif
+
+[exit code 0, 5.8 s]

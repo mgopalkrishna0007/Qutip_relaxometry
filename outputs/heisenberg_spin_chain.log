@@ -1,0 +1,21 @@
+$ python simulations/02_lindblad_master_equation/heisenberg_spin_chain.py --no-show --save-anim
+
+================================================================
+  Heisenberg spin chain
+================================================================
+  N           = 5
+  h           = 6.2832
+  J           = 0.6283
+  gamma       = 0.02
+  hilbert_dim = 32
+================================================================
+  <sigma_z^i>(t_end) closed   : [0.5453 0.8226 0.8226 0.8226 0.9867]
+  <sigma_z^i>(t_end) dephased : [0.7995 0.8    0.8001 0.8001 0.8004]
+  total <sum sigma_z> conserved (closed): 4.0000 -> 4.0000
+  spin-0 transverse length |r_perp|: 1.000 -> 0.0124 (dephasing envelope e^(-2 gamma t) = 0.0183)
+[figure] saved figures/heisenberg_spin_chain/sz_first_last_closed_vs_dephased.png
+[figure] saved figures/heisenberg_spin_chain/sz_heatmap_closed_vs_dephased.png
+[figure] saved figures/heisenberg_spin_chain/bloch_qubit0.png
+[anim]   saved figures/heisenberg_spin_chain/bloch_qubit0_animation.gif
+
+[exit code 0, 6.7 s]

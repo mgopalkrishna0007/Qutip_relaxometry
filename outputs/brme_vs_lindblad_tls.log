@@ -1,0 +1,22 @@
+$ python simulations/04_bloch_redfield/brme_vs_lindblad_tls.py --no-show --save-anim
+
+================================================================
+  Bloch-Redfield vs Lindblad (decaying qubit)
+================================================================
+  epsilon = 3.1416
+  gamma   = 0.25
+================================================================
+  max |<sigma_i>_ME - <sigma_i>_BR| (e_ops)  = 1.55e-15
+  max |<sigma_x>_ME - <sigma_x>_BR| (states) = 5.00e-16
+  steady state (BR) =
+ [[0. 0.]
+ [0. 1.]]
+  steady state (ME) =
+ [[0. 0.]
+ [0. 1.]]
+  all consistency checks passed
+[figure] saved figures/brme_vs_lindblad_tls/expectation_values_me_vs_brme.png
+[figure] saved figures/brme_vs_lindblad_tls/steady_states_hinton.png
+[anim]   saved figures/brme_vs_lindblad_tls/hinton_animation.gif
+
+[exit code 0, 3.3 s]

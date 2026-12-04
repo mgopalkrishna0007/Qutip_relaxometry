@@ -1,0 +1,21 @@
+$ python simulations/05_floquet/floquet_markov_driven_tls.py --no-show --save-anim
+
+================================================================
+  Floquet–Markov driven qubit
+================================================================
+  eps0          = 6.2832
+  A             = 1.5708
+  omega         = 6.2832
+  gamma1        = 0.1
+  gamma2        = 0.15
+  quasienergies = [-2.7491  2.7491]
+  Gamma_bare    = 2*pi*S(eps0) = 0.3142
+================================================================
+  max |P1(Floquet basis) - P1(out.states)| = 0.00e+00
+  long-time averages (last 5 periods):
+    Floquet–Markov           <P1> = 0.4884
+    Lindblad sigma_x         <P1> = 0.4961
+    Lindblad sigma_- (T=0)   <P1> = 0.4581
+[figure] saved figures/floquet_markov_driven_tls/floquet_vs_lindblad.png
+
+[exit code 0, 1.4 s]

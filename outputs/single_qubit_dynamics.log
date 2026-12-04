@@ -1,0 +1,26 @@
+$ python simulations/02_lindblad_master_equation/single_qubit_dynamics.py --no-show --save-anim
+
+================================================================
+  Part 1: damped Rabi oscillation
+================================================================
+  delta             = 6.2832
+  g                 = 0.25
+  max_err_vs_exact  = 8.46e-08
+  max_err_vs_approx = 3.86e-02
+================================================================
+[figure] saved figures/single_qubit_dynamics/damped_rabi_oscillation.png
+
+================================================================
+  Parts 2-4: precession about a tilted axis
+================================================================
+  theta_over_pi = 0.2
+  gamma_phase   = 0.5
+  gamma_relax   = 0.5
+================================================================
+  Coherent (no dissipation)    final Bloch vector = [ 0. -0.  1.], |r| = 1.0000
+  Dephasing ($T_2$)            final Bloch vector = [ 0.0774 -0.0045  0.1228], |r| = 0.1452
+  Relaxation ($T_1$)           final Bloch vector = [-0.5516  0.0095 -0.5288], |r| = 0.7642
+[figure] saved figures/single_qubit_dynamics/bloch_coherent_dephasing_relaxation.png
+[figure] saved figures/single_qubit_dynamics/bloch_components_vs_time.png
+
+[exit code 0, 1.6 s]
